@@ -2,11 +2,17 @@ In every sample, there are variation even if the sample is random.
 
 Our samples are far from random. We sample based on characteristics of Census geographies to account for non-response and oversample- observe more samples than is representative of some characteristics, so we can study that characteristic.
 
-To make our data be a closer representation of the population, we apply weights. These weights can be used to derive statistics such as proportions, totals, medians, and means, in a fairly straightforward manner.
+To make our estimates match more closely to a representation of the population, we apply weights. These weights can be used to derive statistics such as proportions, totals, medians, and means, in a fairly straightforward manner.
 
 Calculating standard errors has never been entirely clear to us. At one point, we just assumed a simple random sample to calculate errors, because we felt that was better than not providing any measurement of error - at least it points out to the analyst some degree of variability in the data, and to be wary in drawing conclusions from results that are somewhat close to each other. As in the transit mode share went from 3.2% to 3.4% - well that's probably not a measurable change.
 
 Because of the weighting, it seems like there are not closed form solutions to standard error calculations. PUMS uses replicate weights which I think are a way to approximate variation in data resulting from sampling and weighting.
+
+Another further conundrum with measuring standard error, is that many of our metrics are not sampled directly. Trip mode shares are key metric used to measure progress towards transit, walking, and biking. However, our sample comes from households, not trips. Trips are a secondary measurement from people within those households. Trips within households are not independent observations - they are highly correlated with each other. Furthermore, we often sample the same household across many days with the smartphone survey. Our estimates of standard error should account for the interrelated nature of the observations, that they are truly dependent on each other within the household and across days.
+
+
+Recently, we've been trying to use some R packages to calculate standard error: [survey](https://cran.r-project.org/web/packages/survey/index.html) and [srvyr](https://cran.r-project.org/web/packages/srvyr/index.html). When we 
+
 
 
 
