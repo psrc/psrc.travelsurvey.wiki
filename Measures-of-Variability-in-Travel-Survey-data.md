@@ -6,4 +6,7 @@ To make our data be a closer representation of the population, we apply weights.
 
 Calculating standard errors has never been entirely clear to us. At one point, we just assumed a simple random sample to calculate errors, because we felt that was better than not providing any measurement of error - at least it points out to the analyst some degree of variability in the data, and to be wary in drawing conclusions from results that are somewhat close to each other. As in the transit mode share went from 3.2% to 3.4% - well that's probably not a measurable change.
 
+Because of the weighting, it seems like there are not closed form solutions to standard error calculations. PUMS uses replicate weights which I think are a way to approximate variation in data resulting from sampling and weighting.
+
+
 
