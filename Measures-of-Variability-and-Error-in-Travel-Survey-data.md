@@ -27,6 +27,8 @@ In this case, we had more households observed in 2017/2019, but a higher measure
 
 Further, in this case, the error estimate implies that we can't really conclusions from the data as far as if displacement rates changed (again we could test for significance, if wanted).
 
+Examples of how we typically report standard error and related measures can be seen here: [walk and bike data story](https://www.psrc.org/media/7434), [special needs transportation committee presentation](https://www.psrc.org/media/6990)
+
 Some potential ways to move forward:
 
 
@@ -36,5 +38,4 @@ Some potential ways to move forward:
 
 * Get more experienced survey statisticians to help us with our questions - who and how?
 
-* Enlist other public agencies working on this problem. Somebody probably remembers something from school better. I think I took a survey sampling class in 2004 so no wonder can't remember much.
-
+* Enlist other public agencies working on this problem. 
