@@ -13,8 +13,14 @@ Because of the weighting, it seems like there are not closed form solutions to s
 Another further conundrum with measuring standard error, is that many of our metrics are not sampled directly. Trip mode shares are key metric used to measure progress towards transit, walking, and biking. However, our sample comes from households, not trips. Trips are a secondary measurement from people within those households. Trips within households are not independent observations - they are highly correlated with each other. Furthermore, we often sample the same household across many days with the smartphone survey. Our estimates of standard error should account for the interrelated nature of the observations, that they are truly dependent on each other within the household and across days.
 
 
-Recently, we've been trying to use some R packages to calculate standard error: [survey](https://cran.r-project.org/web/packages/survey/index.html) and [srvyr](https://cran.r-project.org/web/packages/srvyr/index.html). When we 
+Recently, we've been trying to use some R packages to calculate standard error: [survey](https://cran.r-project.org/web/packages/survey/index.html) and [srvyr](https://cran.r-project.org/web/packages/srvyr/index.html). Using these packages, we are able to specify the weights in the sample design. But I do not understand how the survey package is using the weights in the back end. I don't understand how the pieces together- we have variability from regular sampling, variability from non-response, variability because of the weighting process.
 
+When we started using the survey package with weight, as opposed to using simple closed form solutions for error, the estimates of error were much larger. This seems reasonable based on what I've read but I can't understand just how much more error we should expect. See [for example](https://stats.stackexchange.com/questions/391390/why-does-weighting-increase-the-standard-error-of-an-estimate-of-a-proportion).
+
+
+You can see an example of the types of error we estimate looking at our [shiny app](https://psrcwa.shinyapps.io/travel-study-stories/) For example select, 2017/2019, Travel, Mode group. It takes a minute for the app to wake up, so please wait. You will see we measured the Transit mode share as 5.2% +/- 0.4%. 
+
+Or if  you select 2021, Reason for leaving previous residence, was the household displaced from its previous location, the estiamte is 26.0% +/- 4.1%, and 2017/2019, Reasons
 
 
 
