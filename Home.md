@@ -6,4 +6,4 @@ Welcome to the psrc.travelsurvey wiki!
 [**psrc.travelsurvey** package documentation](https://psrc.github.io/psrccensus/) is created using [**pkgdown**](https://pkgdown.r-lib.org/articles/pkgdown.html) through [Github pages](https://docs.github.com/en/pages); website updates are triggered automatically when changes are pushed to the repository. 
 
 
-[[Measures of Variability in Travel Survey data]]
+[Measures of Variability and Error in Travel Survey data]
