@@ -25,7 +25,7 @@ In this case, how are we accounting for the non-independence of the trip observa
 Or looking at residential displacement, 2017/2019, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 29.6% +/- 6.5%. 362 displaced, 943 not displaced. The margins of error assume a 90% CI, z= 1.645.
 If  you select 2021, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 26.0% +/- 4.1%.  The total observations were 217 displaced, 545 not displaced.
 
-In this case, we had more households observed in 2017/2019, but a higher measure of error. I'm guessing this has something to do with how the survey package is using the weights to estimate error, but I don't know.
+In this case, we had more households observed in 2017/2019, but a higher measure of error. I'm guessing this has something to do with how the survey package is using the weights to estimate error, but I don't know. I don't know if these estimates are reasonable or not. 
 
 Further, in this case, the error estimate implies that we can't really conclusions from the data as far as if displacement rates changed (again we could test for significance, if wanted).
 
@@ -34,5 +34,9 @@ Some potential ways to move forward:
 
 * Jump into the [survey](https://github.com/cran/survey) and [srvyr](https://github.com/cran/srvyr) code to understand what it doing.
 
+* Try building our own replicate weights and seeing what happens (I think this is easy to operationalize).
+
 * Get more experienced survey statisticians to help us with our questions - who and how?
+
+* Enlist other public agencies working on this problem. Somebody probably remembers something from school better. I think I took a survey sampling class in 2004 so no wonder can't remember much.
 
