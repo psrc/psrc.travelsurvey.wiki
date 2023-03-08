@@ -18,11 +18,14 @@ Recently, we've been trying to use some R packages to calculate standard error: 
 When we started using the survey package with weight, as opposed to using simple closed form solutions for error, the estimates of error were much larger. This seems reasonable based on what I've read but I can't understand just how much more error we should expect. See [for example](https://stats.stackexchange.com/questions/391390/why-does-weighting-increase-the-standard-error-of-an-estimate-of-a-proportion).
 
 
-The shiny app and psrc.travelsurvey library use the survey and srvyr package methods for estimating errors. You can see an example of the types of error we estimate looking at our [shiny app](https://psrcwa.shinyapps.io/travel-study-stories/) For example select, 2017/2019, Travel, Mode group. It takes a minute for the app to wake up, so please wait. You will see we measured the Transit mode share as 5.2% +/- 0.4%.  If you select the same data for 2021, you will se the transit mode share is 3.2% +/- 0.4%. So in this case, we would most likely draw the conclusion that mode share did go down (we could do a statistical test for significance if we want, but it looks like it did). T
+The shiny app and psrc.travelsurvey library use the survey and srvyr package methods for estimating errors. You can see an example of the types of error we estimate looking at our [shiny app](https://psrcwa.shinyapps.io/travel-study-stories/) For example select, 2017/2019, Travel, Mode group. It takes a minute for the app to wake up, so please wait. You will see we measured the Transit mode share as 5.2% +/- 0.4%.  If you select the same data for 2021, you will se the transit mode share is 3.2% +/- 0.4%. So in this case, we would most likely draw the conclusion that mode share did go down (we could do a statistical test for significance if we want, but it looks like it did). The result seems most likely reasonable given COVID conditions, not too big of a difference, and not too small.
 
 In this case, how are we accounting for the non-independence of the trip observations across households and times? I don't think we are, so maybe this is still an underestimate of variability?
 
-Or if  you select 2021, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 26.0% +/- 4.1%, and 2017/2019, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 29.6% +/- 6.5%.
+Or looking at residential dispalcement, 2017/2019, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 29.6% +/- 6.5%. 362 displaced, 943 not displaced.
+If  you select 2021, Reason for leaving previous residence, was the household displaced from its previous location, the proportion estimate is 26.0% +/- 4.1%.  The total observations were 217 displaced, 545 not displaced.
+
+In this case, we had more households observed in 2017/2019, but a higher meaassure of
 
 
 
