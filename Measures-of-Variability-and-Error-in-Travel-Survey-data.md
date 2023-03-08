@@ -1,6 +1,4 @@
-In every sample, there are variation even if the sample is random.
-
-Our samples are far from random. See [this document](https://www.psrc.org/media/6322). We sample based on characteristics of Census geographies to account for non-response and oversample- observe more samples than is representative of some characteristics, so we can study that characteristic.
+In every sample, there are variability and error resulting from the sampling process, even in random samples. Our samples are far from random. See [this document](https://www.psrc.org/media/6322). We sample based on characteristics of Census geographies to account for non-response and oversample- observe more samples than is representative of some characteristics, so we can study that characteristic.
 
 To make our estimates match more closely to a representation of the population, we apply weights. These weights can be used to derive statistics such as proportions, totals, medians, and means, in a fairly straightforward manner. In the surveying world, the sampling frame can be translated into strata that have statistical implications.
 
